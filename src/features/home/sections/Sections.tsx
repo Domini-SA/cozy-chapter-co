@@ -1,7 +1,11 @@
 import { motion, useReducedMotion } from 'motion/react';
 
 import { BOOK_ONE, SERIES } from '@/shared/catalog';
-import { ctaLabel, faq, lane, price, sample, who } from '@/shared/content';
+import catPhoto from '@/assets/photos/cat-on-windowsill.jpg';
+import teaPhoto from '@/assets/photos/hand-with-tea-at-dusk.jpg';
+import trayPhoto from '@/assets/photos/tea-tray-in-bed.jpg';
+import teacupPhoto from '@/assets/photos/teacup-and-old-books.jpg';
+import { ctaLabel, faq, lane, photos, price, sample, who } from '@/shared/content';
 import { ButtonLink, Cat, cn, Eyebrow, FacadePlan, FaqList, Lines, Reveal, Section } from '@/shared/design-system';
 import { duration, easing, lightVariants } from '@/shared/motion/tokens';
 
@@ -97,6 +101,15 @@ export function Sample() {
           </ButtonLink>
           <p className="mt-6 max-w-[27rem] text-small text-text-soft italic max-md:hidden">{sample.note}</p>
           <p className="mt-4 text-small text-text-soft md:hidden">{sample.bodyMobile}</p>
+          <img
+            src={catPhoto}
+            alt={photos.cat}
+            width={1024}
+            height={683}
+            loading="lazy"
+            decoding="async"
+            className="mt-10 aspect-[3/2] w-full max-w-[27rem] object-cover object-[60%_50%]"
+          />
         </Reveal>
       </div>
     </Section>
@@ -115,6 +128,17 @@ export function Who() {
         <h2 id="who-title" className="mt-10 display text-h2">
           {who.title}
         </h2>
+      </Reveal>
+      <Reveal as="figure" i={1} className="mx-auto mt-12 max-w-[60rem] md:mt-16">
+        <img
+          src={trayPhoto}
+          alt={photos.tray}
+          width={1024}
+          height={805}
+          loading="lazy"
+          decoding="async"
+          className="aspect-[4/3] w-full object-cover object-[55%_60%] md:aspect-[21/9]"
+        />
       </Reveal>
       <div className="mx-auto mt-12 grid max-w-[60rem] gap-12 md:mt-16 md:grid-cols-2 md:gap-20">
         <Reveal as="div" i={1}>
@@ -238,8 +262,17 @@ export function Price() {
             </h2>
             <p className="mt-6 max-w-[28rem] font-serif text-body-l max-md:hidden">{price.body}</p>
             <p className="mt-5 font-serif text-body-l md:hidden">{price.bodyMobile}</p>
+            <img
+              src={teaPhoto}
+              alt={photos.tea}
+              width={1024}
+              height={683}
+              loading="lazy"
+              decoding="async"
+              className="mt-10 aspect-[3/2] w-full max-w-[28rem] object-cover object-[35%_50%] max-lg:hidden"
+            />
           </Reveal>
-          <Reveal as="div" i={1} className="mt-12 max-lg:order-last lg:mt-56">
+          <Reveal as="div" i={1} className="mt-12 max-lg:order-last lg:mt-16">
             <h3 className="title text-[1.625rem]">{price.refundTitle}</h3>
             <p className="mt-3 max-w-[28rem] font-serif text-body-m text-text-soft max-md:hidden">{price.refundBody}</p>
             <p className="mt-3 font-serif text-body-m text-text-soft md:hidden">{price.refundBodyMobile}</p>
@@ -264,6 +297,15 @@ export function Faq() {
             {faq.title}
           </h2>
           <p className="mt-10 max-w-[24rem] font-serif text-body-m text-text-soft max-lg:hidden">{faq.aside}</p>
+          <img
+            src={teacupPhoto}
+            alt={photos.teacup}
+            width={1024}
+            height={656}
+            loading="lazy"
+            decoding="async"
+            className="mt-10 aspect-[4/3] w-full max-w-[24rem] object-cover object-[40%_50%] max-lg:hidden"
+          />
         </Reveal>
         <Reveal as="div" i={1}>
           <FaqList items={faq.items} />

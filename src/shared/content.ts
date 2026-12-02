@@ -42,6 +42,14 @@ export const house = {
   spine: (b: Book) => `Book ${b.n}: ${b.title}`,
 };
 
+/** Fotos reais (Openverse, CC0/domínio público; créditos em src/assets/photos/CREDITS.md). */
+export const photos = {
+  cat: 'A ginger cat asleep on a wooden windowsill, a candle glowing behind the glass.',
+  tray: 'A breakfast tray on an unmade bed: a flowered cup of tea, a sprig of hydrangea and a green clothbound book.',
+  tea: 'A hand around a steaming glass of tea on a wooden table, lit amber by the evening sun.',
+  teacup: 'A blue-and-white teacup beside an open book of poems and an old red hardback.',
+};
+
 export const plan = {
   /** Planta da fachada: janelas 1–5 (as de baixo são 3, 4, 5). */
   label: (lit: readonly number[]) =>
